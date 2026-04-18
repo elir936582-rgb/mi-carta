@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti 💌</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #ffd6e0, #fff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 10px;
+  background-color: #ff4f81;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff2a66;
+}
+
+.card {
+  display: none;
+  background: white;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: left;
+  animation: fadeIn 1s ease;
+}
+
+.card h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2em;
+}
+
+.card p {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <button onclick="mostrarCarta()">💌 Abrir carta</button>
+  <div style="text-align:center; margin-top:10px;">
+  <img src="img/imglove.png" style="width:70px;">
+</div>
+
+  <div class="card" id="carta">
+<div style="width:100%; border-radius:15px; overflow:hidden; margin-bottom:20px;">
+  <img src="img/jjkook.jpg"
+       style="width:100%; height:auto; display:flex;">
+</div>
+
+
+    <h2>Querida Nani,</h2>
+
+    <p>No sé cómo empezar esta carta sin que se me haga un nudo en el pecho, porque han pasado tres meses… y aun así siento que hemos vivido tanto en tan poco tiempo.</p>
+
+    <p>¿Te acuerdas de cómo empezó todo? De cuando solo éramos un juego… algo que no parecía real… y míranos ahora, sintiendo todo esto que ya no tiene nada de mentira.</p>
+
+    <p>Te volviste mi rutina favorita, la persona a la que quiero contarle todo, incluso lo más pequeño de mi día.</p>
+
+    <p>Sé que no todos los días son perfectos, que tenemos altos y bajos, pero quiero que siempre cuentes conmigo. Quiero que me digas todo, incluso lo que tú creas que es una “boludez”, porque nuestra confianza es lo más bonito que tenemos.</p>
+
+    <p>No puedo tocarte, no puedo abrazarte… pero aun así te siento tan cerca, tan mía, tan real.</p>
+
+    <p>Gracias por estos tres meses, por quedarte, por elegirme y por hacerme sentir un amor tan real.</p>
+
+    <p>Te amo, mi Nani. 💗</p>
+
+    <p>Con todo mi corazón,<br>Tu chica 💌</p>
+  </div>
+</div>
+
+<script>
+function mostrarCarta() {
+  document.getElementById("carta").style.display = "block";
+}
+</script>
+
+</body>
+</html>
